@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Final Exam Quiz Pool 2026</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SPLASH SCREEN -->
+<div id="splash">
+  <div class="splash-bg"></div>
+  <div class="splash-content">
+    <div class="splash-badge">CORE 102 · 2026</div>
+    <h1 class="splash-title">Final Exam<br><span>Quiz Pool</span></h1>
+    <p class="splash-sub">106 Questions · History, Culture & Modernity</p>
+    <div class="splash-stats">
+      <div class="stat"><span>106</span><small>Questions</small></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span>∞</span><small>Attempts</small></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span>100%</span><small>Free</small></div>
+    </div>
+    <button id="startBtn" class="start-btn">Begin Quiz <span>→</span></button>
+  </div>
+  <div class="floating-orbs">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+  </div>
+</div>
+
+<!-- QUIZ SCREEN -->
+<div id="quizScreen" class="hidden">
+  <header class="quiz-header">
+    <div class="header-left">
+      <div class="logo-dot"></div>
+      <span class="header-title">Quiz Pool 2026</span>
+    </div>
+    <div class="header-right">
+      <div class="score-badge">Score: <span id="liveScore">0</span>/<span id="liveTotal">0</span></div>
+      <button id="restartBtn" class="restart-btn">↺ Restart</button>
+    </div>
+  </header>
+
+  <div class="progress-rail">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <div class="quiz-body">
+    <div class="question-counter" id="questionCounter">Question 1 of 106</div>
+    <div class="question-card" id="questionCard">
+      <div class="q-number" id="qNumber">Q1</div>
+      <div class="q-text" id="qText"></div>
+      <div class="options-grid" id="optionsGrid"></div>
+      <div class="fill-answer hidden" id="fillAnswer">
+        <input type="text" id="fillInput" placeholder="Type your answer here…" />
+        <button id="fillSubmit">Submit</button>
+        <div class="fill-reveal hidden" id="fillReveal"></div>
+      </div>
+      <button class="next-btn hidden" id="nextBtn">Next Question →</button>
+    </div>
+  </div>
+</div>
+
+<!-- RESULTS SCREEN -->
+<div id="resultsScreen" class="hidden">
+  <div class="results-bg"></div>
+  <div class="results-content">
+    <div class="trophy" id="trophyIcon">🏆</div>
+    <h2 class="results-title">Quiz Complete!</h2>
+    <div class="results-score-ring">
+      <svg viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="54" class="ring-bg"/>
+        <circle cx="60" cy="60" r="54" class="ring-fill" id="ringFill"/>
+      </svg>
+      <div class="ring-label">
+        <span id="finalScore">0</span>
+        <small>out of <span id="finalTotal">106</span></small>
+      </div>
+    </div>
+    <div class="results-meta">
+      <div class="meta-item"><span id="correctCount">0</span><small>Correct</small></div>
+      <div class="meta-item"><span id="incorrectCount">0</span><small>Incorrect</small></div>
+      <div class="meta-item"><span id="percentScore">0%</span><small>Score</small></div>
+    </div>
+    <div class="grade-banner" id="gradeBanner"></div>
+    <div class="results-btns">
+      <button id="retryBtn" class="retry-btn">Try Again</button>
+      <button id="reviewBtn" class="review-btn">Review Answers</button>
+    </div>
+  </div>
+</div>
+
+<!-- REVIEW SCREEN -->
+<div id="reviewScreen" class="hidden">
+  <header class="quiz-header">
+    <div class="header-left">
+      <div class="logo-dot"></div>
+      <span class="header-title">Review Answers</span>
+    </div>
+    <div class="header-right">
+      <button id="backBtn" class="restart-btn">← Back to Results</button>
+    </div>
+  </header>
+  <div class="review-body" id="reviewBody"></div>
+</div>
+
+<script src="quiz.js"></script>
+</body>
+</html>
